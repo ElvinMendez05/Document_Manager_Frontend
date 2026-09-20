@@ -1,0 +1,612 @@
+﻿@using System.Globalization
+@model List<Document_Manager_Frontend.Models.Dtos.DocumentDto>
+
+@{
+    ViewData["Title"] = "Mis Documentos";
+}
+
+<style>
+    :root {
+        --primary: #1D4ED8;
+        --primary-light: #eff6ff;
+        --accent: #2563EB;
+        --danger: #ef4444;
+        --text-main: #1f2937;
+        --text-muted: #6b7280;
+    }
+
+    /* HEADER */
+    .page-header {
+        background: white;
+        padding: 2rem 0;
+        margin-bottom: 2rem;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .search-container {
+        position: relative;
+        max-width: 500px;
+        width: 100%;
+    }
+
+        .search-container i {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+    .search-input {
+        padding: 12px 16px 12px 48px;
+        border-radius: 12px;
+        border: 1px solid #e5e7eb;
+        width: 100%;
+        background: #f9fafb;
+    }
+
+    /* DOCUMENT GRID */
+    .doc-card {
+        background: white;
+        border-radius: 20px;
+        border: 1px solid #f0f2f5;
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+        .doc-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(29,78,216,0.1);
+        }
+
+    .doc-preview {
+        height: 140px;
+        background: #f1f5f9;
+        border-radius: 20px 20px 0 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .doc-preview i {
+            font-size: 3.5rem;
+            color: #cbd5e1;
+        }
+
+    .doc-actions {
+        padding: 1rem;
+        border-top: 1px solid #f3f4f6;
+        display: flex;
+        gap: 8px;
+    }
+
+    .btn-action-view {
+        background: var(--primary-light);
+        color: var(--primary);
+        border: none;
+        border-radius: 10px;
+        flex: 1;
+        font-weight: 600;
+        padding: 8px;
+        transition: all 0.2s ease;
+    }
+
+        .btn-action-view:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+    .btn-action-delete {
+        background: #fff5f5;
+        color: var(--danger);
+        border: none;
+        border-radius: 10px;
+        width: 40px;
+        transition: all 0.2s ease;
+    }
+
+        .btn-action-delete:hover {
+            background: var(--danger);
+            color: white;
+        }
+
+    .doc-item {
+        animation: fadeInUp 0.4s ease forwards;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(15px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* UPLOAD */
+    .upload-area {
+        border: 2px dashed #e2e8f0;
+        border-radius: 20px;
+        padding: 40px 20px;
+        transition: all 0.2s ease-in-out;
+        cursor: pointer;
+        background: #ffffff;
+        text-align: center;
+    }
+
+        .upload-area:hover, .upload-area.dragover {
+            border-color: var(--accent);
+            background: var(--primary-light);
+        }
+
+    .btn-reset-search-vibrant {
+        /* El azul vibrante de tu imagen */
+        background-color: #0d6efd;
+        color: white;
+        border: none;
+        padding: 12px 28px;
+        border-radius: 12px; /* Bordes suaves como tu botón original */
+        font-weight: 700;
+        font-size: 0.95rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 14px rgba(13, 110, 253, 0.25);
+    }
+
+        .btn-reset-search-vibrant:hover {
+            background-color: #0b5ed7; /* Un tono ligeramente más oscuro para el hover */
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(13, 110, 253, 0.35);
+        }
+
+        .btn-reset-search-vibrant:active {
+            transform: translateY(0);
+        }
+
+        /* Estilo para el icono dentro del botón */
+        .btn-reset-search-vibrant i {
+            line-height: 0;
+        }
+</style>
+
+<div class="page-header">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>
+            <h2 class="fw-bold mb-1">Mis Documentos</h2>
+            <p class="text-muted mb-0">Gestiona y visualiza tus archivos.</p>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+            <div class="search-container">
+                <i class="bi bi-search"></i>
+                <input type="text" id="docSearch" class="search-input" placeholder="Buscar por nombre..." style="width: 300px;">
+            </div>
+            <button type="button" class="btn btn-primary px-4 py-2 rounded-3 fw-bold shadow-sm d-flex align-items-center text-nowrap" data-bs-toggle="modal" data-bs-target="#uploadModal">
+                <i class="bi bi-cloud-plus-fill me-2"></i>
+                <span>Subir Archivo</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="container pb-5">
+    @if (!Model.Any())
+    {
+        <div class="text-center py-5 bg-white rounded-4 border border-2 border-dashed mt-4">
+            <i class="bi bi-folder2-open display-1 text-light"></i>
+            <h3 class="fw-bold mt-3">No hay documentos</h3>
+            <p class="text-muted">Parece que aún no has subido ningún archivo.</p>
+        </div>
+    }
+    else
+    {
+        <div class="row g-4" id="documentsGrid">
+
+            <div id="noResultsMessage" class="col-12 text-center py-5 d-none">
+                <div class="py-4">
+                    <i class="bi bi-search text-muted" style="font-size: 3rem; opacity: 0.5;"></i>
+                    <h4 class="fw-bold mt-3 text-secondary">No se ha encontrado ningún archivo</h4>
+                    <p class="text-muted">No hay coincidencias para "<span id="searchQueryText" class="fw-semibold"></span>"</p>
+                
+                    <button type="button"
+                            class="btn-reset-search-vibrant mt-3"
+                            onclick="document.getElementById('docSearch').value=''; document.getElementById('docSearch').dispatchEvent(new Event('input'));">
+                        <i class="bi bi-arrow-left-short fs-4"></i>
+                        <span>Mostrar todos los archivos</span>
+                    </button>
+                </div>
+            </div>
+
+            @foreach (var doc in Model)
+            {
+                var ext = System.IO.Path.GetExtension(doc.FileName)?.ToLower();
+                var isImg = new[] { ".jpg", ".jpeg", ".png", ".webp", ".gif" }.Contains(ext);
+                var isPdf = ext == ".pdf";
+
+                var canPreview = isImg || isPdf;
+
+                var icon = ext switch
+                {
+                    ".pdf" => "bi-file-earmark-pdf-fill text-danger",
+                    ".doc" or ".docx" => "bi-file-earmark-word-fill text-primary",
+                    ".xls" or ".xlsx" => "bi-file-earmark-excel-fill text-success",
+                    ".ppt" or ".pptx" => "bi-file-earmark-ppt-fill text-warning",
+                    ".jpg" or ".jpeg" or ".png" => "bi-file-earmark-image-fill text-info",
+                    _ => "bi-file-earmark-fill text-dark"
+                };
+
+                <div class="col-12 col-md-6 col-lg-4 col-xl-3 doc-item" data-title="@doc.FileName!.ToLower()">
+                    <div class="doc-card">
+                        <div class="doc-preview" style="height: 180px; overflow: hidden; background: #f8f9fa; display: flex; align-items: center; justify-content: center; position: relative;">
+                            @if (isPdf)
+                            {
+                                <canvas class="pdf-thumbnail" data-url="@Url.Action("Preview", "Document", new { id = doc.Id })" style="max-width: 100%; max-height: 100%; box-shadow: 0 2px 5px rgba(0,0,0,0.1);"></canvas>
+                            }
+                            else if (isImg)
+                            {
+                                <img src="@Url.Action("PreviewPhoto", "Document", new { id = doc.Id })" style="width: 100%; height: 100%; object-fit: cover;" />
+                            }
+                            else
+                            {
+                                <i class="bi @icon" style="font-size: 3.5rem;"></i>
+                            }
+                        </div>
+                        <div class="p-3 flex-grow-1">
+                            <span class="fw-bold d-block text-truncate" title="@doc.FileName">@doc.FileName</span>
+                            <small class="text-muted"><i class="bi bi-calendar-event me-1"></i> @doc.CreatedAt.ToString("dd MMM yyyy", new System.Globalization.CultureInfo("es-ES"))</small>
+                        </div>
+                        <div class="doc-actions">
+                           
+                            @if (canPreview) {
+                            <button class="btn-action-view" data-bs-toggle="modal"
+                                    data-bs-target="@(isImg ? "#imageModal" : "#pdfModal")"
+                                    data-pdf="@Url.Action("Preview", "Document", new { id = doc.Id })"
+                                    data-img="@Url.Action("PreviewPhoto", "Document", new { id = doc.Id })">
+                                <i class="bi bi-eye-fill me-1"></i> Ver
+                            </button> 
+                            
+                           }
+                           else
+                            {
+                            <a href="@Url.Action("Preview", "Document", new { id = doc.Id })"
+                               class="btn-action-view text-decoration-none d-flex align-items-center justify-content-center"
+                               download="@doc.FileName">
+                                <i class="bi bi-cloud-arrow-down-fill me-1"></i> Descargar
+                            </a>
+                            }
+
+
+                            <form asp-action="Delete" asp-route-id="@doc.Id" method="post">
+                                @Html.AntiForgeryToken()
+                                <button type="button" class="btn-action-delete py-2 btn-delete-confirm" title="Eliminar"><i class="bi bi-trash3-fill"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+<div class="modal fade" id="uploadModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg rounded-4">
+            <form asp-action="Upload" method="post" enctype="multipart/form-data">
+                @Html.AntiForgeryToken()
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Subir Documento</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="upload-area" id="dropZone" style="border: 2px dashed #ccc; padding: 20px; text-align: center; cursor: pointer;">
+                        <i class="bi bi-upload fs-2 mb-3 text-primary"></i>
+                        <p class="fw-bold mb-1">Arrastra tu archivo aquí</p>
+                        <small class="text-muted">PDF, Imágenes, Office (Máx 10MB)</small>
+                        <input type="file" 
+                            name="File" 
+                            id="fileInput" 
+                            class="d-none" 
+                          @*   accept=".pdf,.doc,.docx,.txt,.rtf,.odt,.xls,.xlsx,.csv,.ods,.ppt,.pptx,.odp,.jpg,.jpeg,.png,.gif,.webp,.svg,.zip,.rar,.7z"  *@
+                            required>
+                    </div>
+                    <div id="fileInfo" class="mt-4 d-none">
+                        <div class="d-flex align-items-center gap-3">
+                            <i id="fileIcon" class="fs-1"></i>
+                            <div class="flex-grow-1">
+                                <div id="fileNameDisplay" class="fw-semibold small"></div>
+                                <div id="fileSize" class="text-muted small"></div>
+                            </div>
+                        </div>
+                        <div class="progress mt-3 d-none" id="uploadProgressContainer">
+                            <div id="uploadProgress" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width:0%"></div>
+                        </div>
+                    </div>
+                    <div id="previewContainer" class="mt-3 d-none">
+                        <iframe id="filePreview" class="w-100 rounded-3 border" style="height:350px;"></iframe>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Subir</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="pdfModal" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content rounded-4 overflow-hidden">
+            <div class="modal-header"><h5 class="modal-title fw-bold">Vista previa</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body p-0 bg-dark"><iframe id="pdfViewer" style="width:100%; height:75vh; border:none;"></iframe></div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="imageModal" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content rounded-4 overflow-hidden">
+            <div class="modal-header"><h5 class="modal-title fw-bold">Vista previa</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body p-0 bg-dark d-flex justify-content-center align-items-center">
+                <img id="imageViewer" style="max-width:100%; max-height:75vh; object-fit:contain;" />
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Referencias
+            const dropZone = document.getElementById("dropZone");
+            const fileInput = document.getElementById("fileInput");
+            const fileInfo = document.getElementById("fileInfo");
+            const fileNameEl = document.getElementById("fileNameDisplay");
+            const fileSizeEl = document.getElementById("fileSize");
+            const fileIcon = document.getElementById("fileIcon");
+            const previewContainer = document.getElementById("previewContainer");
+            const filePreview = document.getElementById("filePreview");
+            const uploadProgress = document.getElementById("uploadProgress");
+            const uploadProgressContainer = document.getElementById("uploadProgressContainer");
+            const form = document.querySelector("#uploadModal form");
+            const uploadModalEl = document.getElementById('uploadModal');
+
+            // 1. Click Selector
+            dropZone.addEventListener("click", () => fileInput.click());
+
+            // 2. Drag & Drop con tus estilos originales
+            ["dragover", "dragenter"].forEach(type => {
+                dropZone.addEventListener(type, (e) => {
+                    e.preventDefault();
+                    dropZone.style.borderColor = "#0d6efd";
+                    dropZone.style.backgroundColor = "#f8f9fa";
+                });
+            });
+
+            ["dragleave", "drop"].forEach(type => {
+                dropZone.addEventListener(type, () => {
+                    dropZone.style.borderColor = "#ccc";
+                    dropZone.style.backgroundColor = "transparent";
+                });
+            });
+
+            dropZone.addEventListener("drop", (e) => {
+                e.preventDefault();
+                if (e.dataTransfer.files.length) {
+                    fileInput.files = e.dataTransfer.files;
+                    handleFile();
+                }
+            });
+
+            fileInput.addEventListener("change", handleFile);
+
+            function setIcon(ext) {
+                const map = {
+                    pdf: "bi bi-file-earmark-pdf-fill text-danger",
+                    doc: "bi bi-file-earmark-word-fill text-primary", docx: "bi bi-file-earmark-word-fill text-primary",
+                    xls: "bi bi-file-earmark-excel-fill text-success", xlsx: "bi bi-file-earmark-excel-fill text-success",
+                    jpg: "bi bi-file-earmark-image-fill text-info", jpeg: "bi bi-file-earmark-image-fill text-info", png: "bi bi-file-earmark-image-fill text-info"
+                };
+                fileIcon.className = (map[ext] || "bi bi-file-earmark-fill text-dark") + " fs-1";
+            }
+
+            function handleFile() {
+                const file = fileInput.files[0];
+                if (!file) return;
+
+                const extension = file.name.split('.').pop().toLowerCase();
+                fileNameEl.textContent = file.name;
+                fileSizeEl.textContent = (file.size / (1024 * 1024)).toFixed(2) + " MB";
+                fileInfo.classList.remove("d-none");
+
+                setIcon(extension);
+
+                const localURL = URL.createObjectURL(file);
+                if (extension === "pdf" || ["jpg","jpeg","png","gif","webp"].includes(extension)) {
+                    filePreview.src = localURL;
+                    previewContainer.classList.remove("d-none");
+                } else {
+                    previewContainer.classList.add("d-none");
+                }
+            }
+
+            // 3. Envío AJAX con PROGRESO y Límite 10MB
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+                const file = fileInput.files[0];
+                if (!file) return;
+
+                const maxsize = 10 * 1024 * 1024; // AUMENTADO A 10MB
+                if (file.size > maxsize) {
+                     Swal.fire({
+                        title: 'Archivo demasiado grande',
+                        text: "El tamaño máximo permitido es de 10MB.",
+                        icon: 'error',
+                        confirmButtonColor: '#1D4ED8',
+                        borderRadius: '20px'
+                    });
+                    return;
+                }
+
+                const formData = new FormData(form);
+                const xhr = new XMLHttpRequest();
+                xhr.open("POST", form.action);
+
+                xhr.upload.addEventListener("progress", (e) => {
+                    if (e.lengthComputable) {
+                        uploadProgressContainer.classList.remove("d-none");
+                        const percent = Math.round((e.loaded / e.total) * 100);
+                        uploadProgress.style.width = percent + "%";
+                        uploadProgress.textContent = percent + "%";
+                    }
+                });
+
+              xhr.onload = () => {
+                    if (xhr.status === 200 || xhr.status === 201) {
+                        Swal.fire({
+                            title: '¡Subida exitosa!',
+                            text: 'Tu documento se ha guardado correctamente.',
+                            icon: 'success',
+                            timer: 2000,
+                            showConfirmButton: false,
+                            borderRadius: '20px'
+                        }).then(() => {
+                            window.location.reload();
+                        });
+                    } else {
+                        Swal.fire({
+                            title: 'Error',
+                            text: 'Hubo un problema al intentar subir el archivo.',
+                            icon: 'error',
+                            confirmButtonColor: '#1D4ED8',
+                            borderRadius: '20px'
+                        });
+                    }
+                };
+                xhr.send(formData);
+            });
+
+            // 4. Lógica de Modales Ver (PDF e Imagen)
+            const setupViewer = (modalId, viewerId, attr) => {
+                const modal = document.getElementById(modalId);
+                if(modal) {
+                    modal.addEventListener('show.bs.modal', (e) => {
+                        const url = e.relatedTarget.getAttribute(attr);
+                        document.getElementById(viewerId).src = url || "";
+                    });
+                    modal.addEventListener('hidden.bs.modal', () => {
+                        document.getElementById(viewerId).src = "";
+                    });
+                }
+            };
+
+            setupViewer('pdfModal', 'pdfViewer', 'data-pdf');
+            setupViewer('imageModal', 'imageViewer', 'data-img');
+
+            // Reset Modal al cerrar (Tu lógica original)
+            uploadModalEl.addEventListener('hidden.bs.modal', () => {
+                form.reset();
+                fileInfo.classList.add("d-none");
+                previewContainer.classList.add("d-none");
+                filePreview.src = "";
+                uploadProgressContainer.classList.add("d-none");
+            });
+
+            // 5. Miniaturas PDF.js
+            pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';
+            document.querySelectorAll('.pdf-thumbnail').forEach(canvas => {
+                const url = canvas.getAttribute('data-url');
+                pdfjsLib.getDocument(url).promise.then(pdf => pdf.getPage(1)).then(page => {
+                    const viewport = page.getViewport({ scale: 0.4 });
+                    canvas.height = viewport.height;
+                    canvas.width = viewport.width;
+                    page.render({ canvasContext: canvas.getContext('2d'), viewport: viewport });
+                }).catch(() => {
+                    canvas.parentElement.innerHTML = '<i class="bi bi-file-earmark-pdf text-muted" style="font-size: 3rem;"></i>';
+                });
+            });
+        });
+
+        // Manejo de eliminación con SweetAlert2
+        document.querySelectorAll('.btn-delete-confirm').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const form = this.closest('form');
+
+                Swal.fire({
+                    title: '¿Estás seguro?',
+                    text: "No podrás revertir esta acción",
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#1D4ED8', // Tu color --primary
+                    cancelButtonColor: '#ef4444', // Tu color --danger
+                    confirmButtonText: 'Sí, eliminar',
+                    cancelButtonText: 'Cancelar',
+                    background: '#ffffff',
+                    borderRadius: '20px'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        // Enviar el formulario vía AJAX o directamente
+                        const formData = new FormData(form);
+
+                        fetch(form.action, {
+                            method: 'POST',
+                            body: formData
+                        }).then(response => {
+                            if (response.ok) {
+                                Swal.fire({
+                                    title: '¡Eliminado!',
+                                    text: 'El documento ha sido borrado correctamente.',
+                                    icon: 'success',
+                                    timer: 2000,
+                                    showConfirmButton: false,
+                                    borderRadius: '20px'
+                                }).then(() => {
+                                    window.location.reload(); // Recargar para ver los cambios
+                                });
+                            } else {
+                                Swal.fire('Error', 'No se pudo eliminar el archivo', 'error');
+                            }
+                        });
+                    }
+                });
+            });
+        });
+
+          document.getElementById('docSearch').addEventListener('input', function(e) {
+                const term = e.target.value.toLowerCase().trim();
+                const items = document.querySelectorAll('.doc-item');
+                const noResults = document.getElementById('noResultsMessage');
+                const searchQueryText = document.getElementById('searchQueryText');
+
+            let foundAny = false;
+
+            items.forEach(item => {
+                const title = item.getAttribute('data-title');
+                // Verificamos si el título coincide con la búsqueda
+                if (title.includes(term)) {
+                    item.style.display = 'block';
+                    foundAny = true;
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+
+            // Lógica para mostrar/ocultar el mensaje de "No encontrado"
+            if (!foundAny && term !== "") {
+                noResults.classList.remove('d-none');
+                if(searchQueryText) searchQueryText.textContent = term;
+            } else {
+                noResults.classList.add('d-none');
+            }
+        });
+    </script>
+}

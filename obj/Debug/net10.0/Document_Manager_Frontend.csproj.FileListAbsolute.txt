@@ -1,0 +1,212 @@
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.AssemblyInfo.cs
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.RazorAssemblyInfo.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.RazorAssemblyInfo.cs
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.sourcelink.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\appsettings.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.staticwebassets.runtime.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.staticwebassets.endpoints.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.exe
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.deps.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.runtimeconfig.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.pdb
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\scopedcss\bundle\Document_Manager_Frontend.styles.css
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\scopedcss\projectbundle\Document_Manager_Frontend.bundle.scp.css
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pirc360bqd-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\tsh417zefh-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pna1g382o4-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\yoduhx46vm-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3kgrwusxm2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ke9d1a6qmc-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ysamd38x3v-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\itv137in68-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\z0cmuozvns-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\9htd1wr6zs-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pk028goyvu-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3b9dmcm2x9-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\vktqoumuw2-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\iukmr1hfzn-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ztfsu06a8w-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\cp9ei6gi96-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\sinv9xdq8i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\21xid7cho3-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zseoywmvo0-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ig900ipvpy-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zs2h9mp6g0-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\hf4a2ek0vh-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zzxrcnl4tl-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\iu34huyw25-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\6gsnz5wmmq-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\9mp64tytsq-{0}-06098lyss8-06098lyss8.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\7lqz26xilr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\0sdbuy0psy-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zsp6vpvfn6-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ng9udae6t5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\mnld8x93by-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\oaut3khcjf-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\f5ovbtpbtk-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\sotul1u2wf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pnosb6wlly-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\b07blj1qhj-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ws9ofexc9o-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3sikcsbm27-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pi98jnic8g-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\yb3vjifnw1-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\m7yat6syr0-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\7dyrc3kgbl-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\qdouydu820-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3j7rzod8j7-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\qiawiw1n4k-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\h61si1khea-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\vl4wvo4r0s-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\8cksu4f9x9-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\2d3fccp26a-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ecset096an-{0}-356vix0kms-356vix0kms.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\g1s1b4dq0o-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\kt2jwg13vg-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\hwq5x8d43h-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\qcvidsyyqe-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pge92pj318-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\msoknamvnf-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\n166mtva19-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\jos1smqx2o-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\m41ftnil1j-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\peucukpvsf-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ycl36j7sm1-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\6gcfs1k5c0-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\9esmhfgjlb-{0}-ryivtq21qv-ryivtq21qv.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\apbjo3nvgx-{0}-ryivtq21qv-ryivtq21qv.gz
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document.471298CD.Up2Date
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\refint\Document_Manager_Frontend.dll
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.pdb
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.genruntimeconfig.cache
+C:\Users\User\source\repos\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\ref\Document_Manager_Frontend.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\appsettings.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.staticwebassets.runtime.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.staticwebassets.endpoints.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.exe
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.deps.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.runtimeconfig.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Document_Manager_Frontend.pdb
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.csproj.AssemblyReference.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.AssemblyInfoInputs.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.AssemblyInfo.cs
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.csproj.CoreCompileInputs.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.RazorAssemblyInfo.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.RazorAssemblyInfo.cs
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.sourcelink.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\scopedcss\bundle\Document_Manager_Frontend.styles.css
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\scopedcss\projectbundle\Document_Manager_Frontend.bundle.scp.css
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pirc360bqd-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\tsh417zefh-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pna1g382o4-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\yoduhx46vm-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3kgrwusxm2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ke9d1a6qmc-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ysamd38x3v-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\itv137in68-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\z0cmuozvns-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\9htd1wr6zs-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pk028goyvu-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3b9dmcm2x9-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\vktqoumuw2-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\iukmr1hfzn-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ztfsu06a8w-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\cp9ei6gi96-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\sinv9xdq8i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\21xid7cho3-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zseoywmvo0-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ig900ipvpy-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zs2h9mp6g0-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\hf4a2ek0vh-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zzxrcnl4tl-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\iu34huyw25-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\6gsnz5wmmq-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\9mp64tytsq-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\7lqz26xilr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\0sdbuy0psy-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\zsp6vpvfn6-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ng9udae6t5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\mnld8x93by-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\oaut3khcjf-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\f5ovbtpbtk-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\sotul1u2wf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pnosb6wlly-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\b07blj1qhj-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ws9ofexc9o-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3sikcsbm27-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pi98jnic8g-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\yb3vjifnw1-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\m7yat6syr0-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\7dyrc3kgbl-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\qdouydu820-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\3j7rzod8j7-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\qiawiw1n4k-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\h61si1khea-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\vl4wvo4r0s-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\8cksu4f9x9-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\2d3fccp26a-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ecset096an-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\g1s1b4dq0o-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\kt2jwg13vg-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\hwq5x8d43h-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\qcvidsyyqe-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\pge92pj318-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\msoknamvnf-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\n166mtva19-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\jos1smqx2o-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\m41ftnil1j-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\peucukpvsf-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\ycl36j7sm1-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\6gcfs1k5c0-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\9esmhfgjlb-{0}-ryivtq21qv-ryivtq21qv.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\compressed\apbjo3nvgx-{0}-ryivtq21qv-ryivtq21qv.gz
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document.471298CD.Up2Date
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\refint\Document_Manager_Frontend.dll
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.pdb
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\Document_Manager_Frontend.genruntimeconfig.cache
+C:\Users\Dell Power\source\repos\Document_Manager_Frontend_copy (1)\Document_Manager_Frontend_copy\Document_Manager_Frontend\obj\Debug\net10.0\ref\Document_Manager_Frontend.dll

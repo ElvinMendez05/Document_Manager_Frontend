@@ -1,0 +1,158 @@
+﻿@{
+    ViewData["Title"] = "Registro Exitoso";
+    Layout = "_AuthLayout";
+}
+
+<style>
+    :root {
+        --primary: #1D4ED8;
+        --success: #10B981;
+        --bg-gradient: linear-gradient(135deg, #f8faff 0%, #e0e7ff 100%);
+    }
+
+    .success-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 90vh;
+        padding: 20px;
+    }
+
+    .success-card {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        padding: 60px 40px;
+        border-radius: 32px;
+        text-align: center;
+        max-width: 450px;
+        width: 100%;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        /* Animación de entrada */
+        animation: springIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+    }
+
+    @@keyframes springIn {
+        0% {
+            opacity: 0;
+            transform: scale(0.5) translateY(40px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+    }
+
+    /* Animación del Checkmark */
+    .success-icon-wrapper {
+        width: 100px;
+        height: 100px;
+        background: #ecfdf5;
+        color: var(--success);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 30px;
+        position: relative;
+    }
+
+    .checkmark-svg {
+        width: 50px;
+        height: 50px;
+        stroke-dasharray: 100;
+        stroke-dashoffset: 100;
+        animation: drawCheck 0.6s 0.4s ease-out forwards;
+    }
+
+    @@keyframes drawCheck {
+        to {
+            stroke-dashoffset: 0;
+        }
+    }
+
+    /* Ondas de pulso alrededor del icono */
+    .success-icon-wrapper::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        border: 2px solid var(--success);
+        animation: pulse 2s infinite;
+    }
+
+    @@keyframes pulse {
+        0% {
+            transform: scale(1);
+            opacity: 0.5;
+        }
+
+        100% {
+            transform: scale(1.6);
+            opacity: 0;
+        }
+    }
+
+    .success-card h2 {
+        color: #111827;
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 12px;
+        letter-spacing: -1px;
+    }
+
+    .success-card p {
+        color: #6b7280;
+        font-size: 1.1rem;
+        line-height: 1.5;
+        margin-bottom: 30px;
+    }
+
+    .btn-saas-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background-color: var(--primary);
+        color: white;
+        text-decoration: none;
+        padding: 16px 32px;
+        border-radius: 16px;
+        font-weight: 700;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px -5px rgba(29, 78, 216, 0.4);
+        width: 100%;
+    }
+
+        .btn-saas-primary:hover {
+            background-color: #1e40af;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px -5px rgba(29, 78, 216, 0.5);
+            color: white;
+        }
+
+        .btn-saas-primary i {
+            font-size: 1.2rem;
+        }
+</style>
+
+<div class="success-container">
+    <div class="success-card">
+        <div class="success-icon-wrapper">
+            <svg class="checkmark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+        </div>
+
+        <h2>¡Todo listo!</h2>
+        <p>Tu cuenta ha sido creada exitosamente. Bienvenido a la nueva generación de gestión documental.</p>
+
+        <a asp-controller="Auth" asp-action="Login" class="btn-saas-primary">
+            Continuar al ingreso <i class="bi bi-arrow-right-short"></i>
+        </a>
+    </div>
+</div>
+
